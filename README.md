@@ -10,10 +10,9 @@ My interests extend beyond traditional design and development. I enjoy exploring
 
 I believe that my desire to understand, explore, and create is part of what God has called me to do. I see design, development, and music as different expressions of that calling, but not the boundaries of it.
 
-There are far more things that interest me than I have time left on this earth to explore. I find beauty in knowing that there will always be something new to learn, something I don't yet understand, and another way to express what I've come to understand.
+There are far more things that interest me than I have time left on this earth to explore. I find beauty in knowing that there will always be something new to learn, something I don't yet understand, and another way to express what I've come to learn. What is important to me is how I use what I've been given.
 
-What matters most to me is how I use what I've been given.
-
+Something that I live my everyday life by:
 To be intentional with what God has entrusted to me. To remain curious, seek understanding, and use that understanding to create things of substance. To explore without being confined by conventional boundaries, pursue excellence without being consumed by recognition, and leave the people, places, and systems I encounter better than I found them.
 
 > “As each has received a gift, use it to serve one another, as good stewards of God's varied grace.”
