@@ -6,6 +6,24 @@ Much of my work revolves around understanding how people interact with technolog
 
 My interests extend beyond traditional design and development. I enjoy exploring how technology can be used to solve problems, improve existing processes, and bring new ideas to life.
 
+## Purpose
+
+I believe that my desire to understand, explore, and create is part of what God has called me to do. I see design, development, and music as different expressions of that calling, but not the boundaries of it.
+
+There are far more things that interest me than I have time left on this earth to explore. I find beauty in knowing that there will always be something new to learn, something I don't yet understand, and another way to express what I've come to understand.
+
+What matters most to me is how I use what I've been given.
+
+To be intentional with what God has entrusted to me. To remain curious, seek understanding, and use that understanding to create things of substance. To explore without being confined by conventional boundaries, pursue excellence without being consumed by recognition, and leave the people, places, and systems I encounter better than I found them.
+
+> “As each has received a gift, use it to serve one another, as good stewards of God's varied grace.”
+>
+> — 1 Peter 4:10 (ESV)
+
+> “In the same way, let your light shine before others, so that they may see your good works and give glory to your Father who is in heaven.”
+>
+> — Matthew 5:16 (ESV)
+
 ## Projects
 
 ### VitalHours
